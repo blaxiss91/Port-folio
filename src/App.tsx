@@ -71,11 +71,11 @@ export default function App() {
               </div>
               <div className="space-y-2">
                 <p className="font-mono text-[8px] uppercase tracking-widest text-white/30">Age</p>
-                <p className="text-xs uppercase tracking-widest font-bold">17</p>
+                <p className="text-xs uppercase tracking-widest font-bold">18</p>
               </div>
               <div className="space-y-2">
                 <p className="font-mono text-[8px] uppercase tracking-widest text-white/30">Location</p>
-                <p className="text-xs uppercase tracking-widest font-bold">Lycée Jacques Prévert</p>
+                <p className="text-xs uppercase tracking-widest font-bold">But MMi Champs Sur Marne</p>
               </div>
             </div>
           </motion.div>
